@@ -6,11 +6,20 @@ public class itemGenerater : MonoBehaviour
 {
     public GameObject applePrefab;
     public GameObject bombPrefab;
-
+    GameObject gm;
     float spawn = 1.0f;
     float delta = 0f;
     public int ratio = 2;
     public float score = 0f;
+
+    public float speed = -0.03f;
+
+    public void SetParameter(float spawn, float speed, int ratio)
+    {
+        this.spawn = spawn;
+        this.speed = speed;
+        this.ratio = ratio;
+    }
     void Update()
     {
         delta += Time.deltaTime;

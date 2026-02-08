@@ -153,6 +153,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   timeText: {fileID: 1727121852}
   score: {fileID: 1342452746}
+  time: 30
+  generater: {fileID: 424661936}
 --- !u!4 &195685518
 Transform:
   m_ObjectHideFlags: 0
@@ -201,6 +203,7 @@ MonoBehaviour:
   bombPrefab: {fileID: 8356587642446205484, guid: 1457cd2200cc27d4e9d1d775ec26afb3, type: 3}
   ratio: 2
   score: 0
+  speed: -0.03
 --- !u!4 &424661938
 Transform:
   m_ObjectHideFlags: 0
